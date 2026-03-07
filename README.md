@@ -4,10 +4,15 @@ BeatBliss is a full-featured music streaming web application built using Django.
 It allows users to discover music, create playlists, and enjoy seamless audio playback in a modern UI.
 
 The application is designed with scalable backend architecture, secure authentication, and interactive frontend UI.
+<img width="1920" height="954" alt="image" src="https://github.com/user-attachments/assets/96181b9d-3c7f-40a0-b5c3-d3343fc88d8d" />
+
+<img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/6300bc27-a193-484e-8fb7-f272b132c8c7" />
+
+<img width="1920" height="970" alt="image" src="https://github.com/user-attachments/assets/27380081-5c4a-4f0e-8532-e9c092e95de8" />
 
 🚀 Live Demo
 
-🔗 Live App: (Add your Render link)
+🔗 Live App: https://beatbliss-music-streaming-app.onrender.com/
 🔗 GitHub Repository: https://github.com/Shivam-123-yadav/BeatBilsss-WebApp
 
 ✨ Features
@@ -108,8 +113,10 @@ http://127.0.0.1:8000/
 
 Example:
 
-![Home Page](screenshots/home.png)
-![Playlist](screenshots/playlist.png)
+![Home Page] <img width="1920" height="1000" alt="image" src="https://github.com/user-attachments/assets/879dc68d-5831-4d48-8f8b-ef5027a3a3df" />
+
+![Playlist] <img width="1920" height="983" alt="image" src="https://github.com/user-attachments/assets/48d967b2-1308-4d12-aa27-7a79f692baec" />
+
 📈 Future Improvements
 
 Music recommendation system
